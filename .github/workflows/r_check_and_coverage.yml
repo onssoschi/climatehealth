@@ -95,7 +95,7 @@ jobs:
                   upgrade = FALSE
                 )
           '
-        timeout-minutes: 5
+        timeout-minutes: 20
 
       - name: Run package post-install health check
         run: |
