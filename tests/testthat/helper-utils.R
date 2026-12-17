@@ -77,7 +77,7 @@ expect_no_plotting <- function(expr, .local_envir = parent.frame()) {
     save_accessible_ggplot = tripwire("save_accessible_ggplot"),
     run_accessible_pdf_plot = tripwire("run_accessible_pdf_plot"),
     add_plot_logo = tripwire("add_plot_logo"),
-    .local_envir = .local_envir
+    .env = .local_envir
   )
 
   expect_no_device_left_open(expr)
