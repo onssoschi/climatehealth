@@ -42,7 +42,7 @@ This package contains scientific functions dedicated to the following topics in 
 | Temperature-related health effects                                   | ONS             | [Methodology Document](https://doi.org/10.5281/zenodo.14865904)     | The temperature-related health effects code and associated analysis functions are undergoing revision and review corrections. Updates to the R package are coming soon. Please check back later. |
 | Health effects of wildfires        | ONS             | [Methodology Document](https://doi.org/10.5281/zenodo.14052183)     |The indicator can optionally extract wildfire PM2.5 data from the [FMI open-source dataset](https://fmi.b2share.csc.fi/records/g9gyw-1hp10). This functionality is currently compatible with Version 5 only. Earlier dataset versions are not supported. |
 | Mental health                                                      | ONS             | [Methodology Document](https://doi.org/10.5281/zenodo.14050224)     | |
-| Water-borne diseases                                                       | AIMS            | [Methodology Document](https://link.springer.com/article/10.1186/s12940-026-01351-2)     | |
+| Water-borne diseases                                                       | AIMS            | [Methodology Document](https://doi.org/10.1186/s12940-026-01351-2)     | |
 | Health effects of air pollution                                                      | AIMS            | [Methodology Document](https://doi.org/10.5281/zenodo.14871506)     | |
 | Vector-borne diseases                                                            | RIPS/AIMS       | [Methodology Document](https://doi.org/10.5281/zenodo.14871506)     | |
 
