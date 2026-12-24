@@ -51,6 +51,8 @@ This package contains scientific functions dedicated to the following topics in 
 
 For information on how to use this R package, check [here](https://github.com/onssoschi/climatehealth/blob/main/vignettes/getting-started.Rmd)
 
+For a quick reference, see the [climatehealth cheatsheet (PDF)](inst/extdata/climatehealth_cheatsheet.pdf).
+
 ## Package Installation
 
 ### Requirements

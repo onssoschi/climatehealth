@@ -16,6 +16,7 @@ lib
 # Common Data Files
 *.csv
 *.pdf
+!inst/extdata/climatehealth_cheatsheet.pdf
 *.JSON
 *.yml
 *.yaml

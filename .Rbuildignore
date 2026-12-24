@@ -15,5 +15,5 @@
 ^..Rcheck
 ^tools
 ^data/outputs/
-^.*\.pdf$
+^(?!inst/extdata/climatehealth_cheatsheet\.pdf$).*\.pdf$
 ^\.covrignore$

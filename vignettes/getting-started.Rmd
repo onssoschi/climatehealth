@@ -35,6 +35,11 @@ Each topic has a dedicated analysis function that takes a data file path and
 column mappings, fits the appropriate statistical models, and returns results
 and optional plots.
 
+For a quick reference to using the package, see the
+[climatehealth cheatsheet (PDF)](../extdata/climatehealth_cheatsheet.pdf).
+The PDF is included with the installed package; its path in R is
+`system.file("extdata", "climatehealth_cheatsheet.pdf", package = "climatehealth")`.
+
 ---
 
 ## Installation
